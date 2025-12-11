@@ -1,0 +1,174 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* NAVBAR */
+.navbar {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    z-index: 10;
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+}
+
+/* HEADER */
+.header {
+    position: relative;
+    width: 100%;
+    height: 85vh;
+    background-image: url('img/Melasti\ Beach.jpeg'); /* ganti dengan gambar kamu */
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding-top: 120px;
+}
+
+/* Overlay gelap */
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.45);
+}
+
+/* Judul */
+.header h1 {
+    position: relative;
+    text-align: center;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+/* Garis putih di bawah judul */
+.underline {
+    width: 250px;
+    height: 2px;
+    background: white;
+    margin: 10px auto 30px;
+    position: relative;
+}
+
+/* Paragraf */
+.content {
+    position: relative;
+    max-width: 850px;
+    margin: auto;
+    padding: 0 20px;
+    text-align: justify;
+    font-size: 16px;
+}
+
+/* FOOTER */
+/* FOOTER */
+
+.footer {
+    background: #2d2d2d; /* abu gelap elegan */
+    color: #ddd;
+    padding: 60px 80px 30px;
+    margin-top: 130px;
+}
+
+.footer-wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Kolom */
+.footer-col {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-logo {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.footer-col h4 {
+    color: #fff;
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #4aa3ff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+.footer-col p {
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+.footer-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-col ul li {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+}
+
+.footer-col ul li a {
+    color: #ccc;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: #4aa3ff;
+}
+
+/* Garis bawah footer */
+.footer-bottom {
+    border-top: 1px solid #444;
+    text-align: center;
+    padding-top: 15px;
+    margin-top: 40px;
+    font-size: 0.85rem;
+    color: #aaa;
+}
+
+/* Responsif */
+@media (max-width: 768px) {
+    .footer-wrapper {
+        flex-direction: column;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .footer-col h4 {
+        border: none;
+    }
+}
+
